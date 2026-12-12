@@ -4,6 +4,7 @@ guffff karenge time pass hojayagi
 
 To keep gossip ethical and harmless, stick to verifiable facts and public actions rather than spreading baseless rumors or speculating about someone's private life. Never share information told to you in confidence, and avoid attacking a person's appearance, health, or uncontrollable circumstances. Before repeating anything, consider your intent—use conversation to vent constructively or share light news, never as a weapon to ruin someone's reputation. Ultimately, follow the golden rule: only speak about others in a way you would be comfortable with them speaking 
 ![Laptop displaying_programming_code_](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmbGQcCL6h8UydrH8FIgXFYl-F_-VnTjLMNYlSGQHANMwvjeJ8x3NYGUaq&s=10)
+
 ### punishment for breaking rules
 1. Workplace Policies
 Most employers handle harmful gossip under anti-harassment, confidentiality, or code-of-conduct policies rather than a standalone "no-gossip" rule. [1] (https://www.brighthr.com/articles/employee-conduct/gossip-in-the-workplace/), [2] (https://www.quora.com/How-do-you-discipline-an-employee-for-gossiping)
